@@ -3,16 +3,17 @@
 기프티콘·쿠폰을 모아 두고 만료일이 가까운 순서로 보여 주는 앱입니다.
 
 <p>
-  <img src="images/coupon-list.png" width="250" alt="쿠폰 목록">
-  <img src="images/coupon-add.png" width="250" alt="사진에서 자동 인식">
-  <img src="images/coupon-barcode.png" width="250" alt="바코드 보기">
+  <img src="https://github.com/user-attachments/assets/53e8ccf6-51ab-4417-b61c-13f812c83526" width="250" alt="금액이 표시된 쿠폰 목록">
+  <img src="https://github.com/user-attachments/assets/dcad15fd-80c4-44f4-82ba-fb0ad88b4ef9" width="250" alt="금액 자동 인식 및 쿠폰 등록">
+  <img src="https://github.com/user-attachments/assets/39031740-27e3-44c2-9d67-4ca57e1564e5" width="250" alt="금액이 표시된 바코드 화면">
 </p>
 
-<sub>화면의 쿠폰과 번호는 모두 예시입니다.</sub>
+<sub>최신 모바일 웹 화면으로, 쿠폰과 번호는 모두 예시입니다.</sub>
 
 ## 특징
 
-- 쿠폰 사진을 넣으면 상품명·바코드·만료일을 자동으로 읽어 채워 줍니다.
+- 쿠폰 사진이나 문자를 넣으면 상품명·바코드·만료일·금액을 자동으로 읽어 채워 줍니다.
+- 쿠폰 금액을 입력하고 목록과 바코드 화면에서 확인할 수 있습니다.
 - 만료가 가까운 쿠폰부터 보여 주고, 만료 전에 알림을 보냅니다.
 - 일반 쿠폰과 교환권을 나눠 보고, 멤버십 카드도 함께 넣어 둘 수 있습니다.
 - 매장에서 바코드를 누르면 화면이 최대 밝기가 되어 바로 찍을 수 있습니다.
